@@ -3,7 +3,7 @@
 
 package:
   name: r-ggsignif
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: ggsignif_{{ version }}.tar.gz
@@ -14,7 +14,7 @@ source:
 
 build:
   noarch: generic
-  number: 3
+  number: 4
   rpaths:
     - lib/R/lib/
     - lib/
